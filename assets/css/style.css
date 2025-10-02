@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+    align-items: center;
+
+}
+header .logo-container {
+    width: 100px;
+    height: 100px;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+header nav ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    align-items: center;
+}
+
+header nav ul a {
+    text-decoration: none;
+    color: black;
+}
+
+header nav ul li:last-child {
+    border: 1px solid black;
+    border-radius: 25px;
+    padding: 5px;
+}
+
+#home .banner {
+    text-align: center;
+}
+
+#home .article-container {
+    display: flex;
+    text-align: center;
+    gap: 50px;
+    margin: 50px 0 50px 0;
+    padding: 20px;
+}
+
+#home .img-container {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+}
+
+#home .logo-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+#contact {
+    background-color: blue;
+    text-align: center;
+    padding: 50px;
+}
+
+#contact .banner{
+    color : white;
+}
+
+#contact .img-container {
+    width: 80px;
+    height: 80px;
+    margin: auto;
+}
+
+#contact .article-container {
+    background-color: white;
+    display: flex;
+}
+
+
+
+#contact .article-container article {
+   width: 33.33%;
+}
+
+#contact .article-container article:nth-of-type(even) {
+   border-left: 1px solid black;
+   border-right: 1px solid black;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .logo-container {
+    width: 80px;
+    height: 80px;
+    margin: auto;
+    padding: 10px;
+}
+
+footer .social-container {
+    display: flex;
+    gap: 10px;
+}
+
+footer .social-container .img-container {
+    width: 30px;
+    height: 30px;
+}
+
+footer article {
+    width: 60%;
+}
+
+.inscription-link {
+    border: 1px solid black;
+    border-radius: 25px;
+    padding: 5px 0;
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+
+
